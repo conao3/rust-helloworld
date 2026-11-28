@@ -1,4 +1,8 @@
-# rust-helloworld
+<p align="center"><img src="docs/assets/banner.png" alt="rust-helloworld: A minimal Rust program that prints Hello, world! to the console" width="880"></p>
+<p align="center"><strong>A minimal Rust program that prints Hello, world! to the console</strong></p>
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/rust-helloworld" alt="License"></a> <a href="https://github.com/conao3/rust-helloworld/stargazers"><img src="https://img.shields.io/github/stars/conao3/rust-helloworld?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#overview">Overview</a> | <a href="#building">Building</a> | <a href="#running">Running</a> | <a href="#license">License</a></p>
+<h1>rust-helloworld</h1>
 
 A minimal Rust "Hello, World!" example project.
 
